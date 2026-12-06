@@ -1,0 +1,18 @@
+# Dependencies & build output
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+
+# Promotional video workspace & large rendered media (publish video via GitHub README attachment or Releases)
+promo-video/
+*.mp4
+*.mov
+*.wav
+*.mp3
+
+# Local editor & OS artifacts
+.DS_Store
+Thumbs.db
+.env
+.env.local

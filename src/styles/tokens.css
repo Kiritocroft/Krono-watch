@@ -1,0 +1,80 @@
+:root,
+[data-theme="light"] {
+  --bg-canvas: #f4f1ea;
+  --bg-surface: #ebe6db;
+  --bg-subtle: #e1dbcd;
+  --fg-primary: #181614;
+  --fg-secondary: #47433c;
+  --fg-muted: #5e584f;
+  --border-hairline: rgba(24, 22, 20, 0.14);
+  --border-control: #736d63;
+  --accent: #a63a17;
+  --accent-hover: #8a2f12;
+  --accent-fg: #faf8f4;
+  --status-error: #9b1c1c;
+  --status-success: #165938;
+  --disabled-fg: #6b655c;
+  --disabled-bg: #e6e1d5;
+  --stage-bg: #e9e3d5;
+  --stage-grid: rgba(24, 22, 20, 0.08);
+  color-scheme: light;
+}
+
+[data-theme="xray"] {
+  --bg-canvas: #101012;
+  --bg-surface: #18181c;
+  --bg-subtle: #222228;
+  --fg-primary: #f2f0eb;
+  --fg-secondary: #b8b4ab;
+  --fg-muted: #969188;
+  --border-hairline: rgba(242, 240, 235, 0.14);
+  --border-control: #7c7870;
+  --accent: #f59e0b;
+  --accent-hover: #d97706;
+  --accent-fg: #101012;
+  --status-error: #f87171;
+  --status-success: #4ade80;
+  --disabled-fg: #7e7a72;
+  --disabled-bg: #1c1c21;
+  --stage-bg: #0c0c0f;
+  --stage-grid: rgba(245, 158, 11, 0.09);
+  color-scheme: dark;
+}
+
+:root {
+  --type-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --type-ui: 'Instrument Sans', system-ui, -apple-system, sans-serif;
+  --type-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --scale-display: clamp(2.5rem, 1.8rem + 3.4vw, 4.75rem);
+  --scale-h2: clamp(1.75rem, 1.4rem + 1.4vw, 2.5rem);
+  --scale-h3: clamp(1.18rem, 1.08rem + 0.4vw, 1.38rem);
+  --scale-body: 1rem;
+  --scale-sm: 0.875rem;
+  --scale-xs: 0.75rem;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+  --space-24: 96px;
+
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+
+  --ease-horology: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-micro: 160ms;
+  --dur-state: 320ms;
+  --dur-camera: 600ms;
+
+  --container-max: 84rem;
+  --gutter: clamp(1rem, 3.2vw, 3rem);
+}
