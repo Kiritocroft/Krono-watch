@@ -54,7 +54,3 @@ src/
 ├── components/               TourbillonStage, OscilloscopeCanvas, DissectionRail, SpecLedger, AllocationForm
 └── hooks/                    useReducedMotion, useEscapementAudio
 ```
-
-## License
-
-MIT
