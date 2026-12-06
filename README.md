@@ -2,7 +2,9 @@
 
 An interactive Three.js and GLSL horological workbench for inspecting the **Calibre K-04 Flying Tourbillon** directly in the browser. Built with React, TypeScript, Vite, GSAP, Lenis, and a WCAG 2.2 verified dual-mode design system (`DESIGN.md`).
 
-<!-- Drag and drop promo-video/krono-teaser-github.mp4 below in the GitHub README editor to embed the native 30-second video player -->
+
+Uploading krono-teaser-github.mp4…
+
 
 ## Highlights
 
